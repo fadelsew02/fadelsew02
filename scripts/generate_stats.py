@@ -48,7 +48,11 @@ def fetch(login, token):
             break
         page += 1
 
+    # Le GITHUB_TOKEN d'Actions ne voit que l'activité publique : le total serait
+    # très inférieur à celui du profil. On ne l'affiche qu'avec un jeton perso
+    # (secret STATS_TOKEN, portée read:user) qui voit aussi les contributions privées.
     contributions = None
+    token = os.environ.get("STATS_TOKEN")
     if token:
         query = """query($login:String!){user(login:$login){
           contributionsCollection{contributionCalendar{totalContributions}}}}"""

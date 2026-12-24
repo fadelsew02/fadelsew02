@@ -27,6 +27,7 @@ jobs:
       - name: Générer assets/stats.svg
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          STATS_TOKEN: ${{ secrets.STATS_TOKEN }} # optionnel, voir scripts/generate_stats.py
         run: python3 scripts/generate_stats.py "${{ github.repository_owner }}" assets/stats.svg
 
       - name: Commit si la carte a changé
