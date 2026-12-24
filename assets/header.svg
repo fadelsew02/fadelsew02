@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-labelledby="t d">
+  <title id="t">Fadel SEWADE</title>
+  <desc id="d">Développeur web full-stack — Laravel, React, Django. Bannière animée.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="0.55" stop-color="#0b2233"/>
+      <stop offset="1" stop-color="#0a3a45"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e6fbff"/>
+      <stop offset="0.5" stop-color="#7ee7f2"/>
+      <stop offset="1" stop-color="#a5b4fc"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#818cf8" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#818cf8" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#7ee7f2" opacity="0.18"/>
+    </pattern>
+    <clipPath id="round"><rect width="1000" height="280" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1000" height="280" fill="url(#bg)"/>
+    <rect width="1000" height="280" fill="url(#dots)"/>
+
+    <!-- lueurs animées -->
+    <circle r="190" fill="url(#glowA)">
+      <animate attributeName="cx" values="150;330;150" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="60;190;60" dur="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="220" fill="url(#glowB)">
+      <animate attributeName="cx" values="860;650;860" dur="16s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="230;80;230" dur="12s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- symboles de code qui flottent -->
+    <g font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-weight="700" fill="#7ee7f2">
+      <text x="70"  y="70"  font-size="34" opacity="0.22">&lt;/&gt;
+        <animate attributeName="y" values="70;56;70" dur="6s" repeatCount="indefinite"/></text>
+      <text x="880" y="60"  font-size="30" opacity="0.20">{ }
+        <animate attributeName="y" values="60;74;60" dur="7s" repeatCount="indefinite"/></text>
+      <text x="110" y="238" font-size="28" opacity="0.18">$_
+        <animate attributeName="y" values="238;226;238" dur="5s" repeatCount="indefinite"/></text>
+      <text x="835" y="236" font-size="30" opacity="0.20">=&gt;
+        <animate attributeName="y" values="236;224;236" dur="8s" repeatCount="indefinite"/></text>
+      <text x="250" y="40"  font-size="22" opacity="0.14">php
+        <animate attributeName="y" values="40;48;40" dur="9s" repeatCount="indefinite"/></text>
+      <text x="720" y="258" font-size="22" opacity="0.14">tsx
+        <animate attributeName="y" values="258;250;258" dur="10s" repeatCount="indefinite"/></text>
+    </g>
+
+    <!-- nom -->
+    <text x="500" y="128" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif"
+          font-size="68" font-weight="800" letter-spacing="1" fill="url(#name)">Fadel SEWADE
+      <animate attributeName="opacity" values="0;1" dur="1.2s" fill="freeze"/>
+    </text>
+
+    <!-- filet lumineux -->
+    <rect x="300" y="146" width="400" height="3" rx="1.5" fill="url(#line)">
+      <animate attributeName="width" values="0;400" dur="1.4s" fill="freeze"/>
+      <animate attributeName="x" values="500;300" dur="1.4s" fill="freeze"/>
+    </rect>
+
+    <!-- sous-titres qui défilent (cycle de 12 s) -->
+    <g font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="25" text-anchor="middle" fill="#c9f4fa">
+      <text x="500" y="196" opacity="0">&gt; développeur web full-stack
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.30;0.36;1" dur="12s" repeatCount="indefinite"/>
+      </text>
+      <text x="500" y="196" opacity="0">&gt; Laravel · React · Django
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.33;0.39;0.63;0.69;1" dur="12s" repeatCount="indefinite"/>
+      </text>
+      <text x="500" y="196" opacity="0">&gt; du besoin du terrain à la mise en prod
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.66;0.72;0.95;1" dur="12s" repeatCount="indefinite"/>
+      </text>
+    </g>
+  </g>
+</svg>
