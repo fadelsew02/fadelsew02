@@ -11,37 +11,37 @@
   <text x="36" y="44" font-size="17" font-weight="700" fill="#e6fbff">Activité GitHub</text>
   <text x="440" y="44" font-size="17" font-weight="700" fill="#e6fbff">Langages principaux</text>
   <text x="800" y="44" font-size="11" text-anchor="end" fill="#7aa3b0">par nombre de dépôts</text>
-  <text x="36" y="98" font-size="34" font-weight="800" fill="#22d3ee">3 188<animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="0.00s" fill="freeze"/></text>
+  <text x="36" y="98" font-size="34" font-weight="800" fill="#22d3ee">251<animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="0.00s" fill="freeze"/></text>
   <text x="36" y="118" font-size="12" fill="#9bc4d0">Contributions · 12 mois</text>
   <text x="226" y="98" font-size="34" font-weight="800" fill="#818cf8">69<animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="0.15s" fill="freeze"/></text>
   <text x="226" y="118" font-size="12" fill="#9bc4d0">Dépôts publics</text>
-  <text x="36" y="160" font-size="34" font-weight="800" fill="#34d399">11<animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="0.30s" fill="freeze"/></text>
+  <text x="36" y="160" font-size="34" font-weight="800" fill="#34d399">12<animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="0.30s" fill="freeze"/></text>
   <text x="36" y="180" font-size="12" fill="#9bc4d0">Langages pratiqués</text>
   <text x="226" y="160" font-size="34" font-weight="800" fill="#f472b6">2<animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="0.45s" fill="freeze"/></text>
   <text x="226" y="180" font-size="12" fill="#9bc4d0">Abonnés</text>
   <g clip-path="url(#bar)">
   <rect x="440" y="62" width="360" height="12" fill="#12303d"/>
-  <rect x="440.0" y="62" width="91.6" height="12" fill="#f1e05a"><animate attributeName="width" from="0" to="91.6" dur="1s" fill="freeze"/></rect>
-  <rect x="531.6" y="62" width="45.8" height="12" fill="#3178c6"><animate attributeName="width" from="0" to="45.8" dur="1s" fill="freeze"/></rect>
-  <rect x="577.5" y="62" width="45.8" height="12" fill="#701516"><animate attributeName="width" from="0" to="45.8" dur="1s" fill="freeze"/></rect>
-  <rect x="623.3" y="62" width="45.8" height="12" fill="#e34c26"><animate attributeName="width" from="0" to="45.8" dur="1s" fill="freeze"/></rect>
-  <rect x="669.1" y="62" width="32.7" height="12" fill="#8b5cf6"><animate attributeName="width" from="0" to="32.7" dur="1s" fill="freeze"/></rect>
-  <rect x="701.8" y="62" width="32.7" height="12" fill="#b07219"><animate attributeName="width" from="0" to="32.7" dur="1s" fill="freeze"/></rect>
-  <rect x="734.5" y="62" width="65.5" height="12" fill="#475569"><animate attributeName="width" from="0" to="65.5" dur="1s" fill="freeze"/></rect>
+  <rect x="440.0" y="62" width="85.7" height="12" fill="#f1e05a"><animate attributeName="width" from="0" to="85.7" dur="1s" fill="freeze"/></rect>
+  <rect x="525.7" y="62" width="51.4" height="12" fill="#8b5cf6"><animate attributeName="width" from="0" to="51.4" dur="1s" fill="freeze"/></rect>
+  <rect x="577.1" y="62" width="40.0" height="12" fill="#e34c26"><animate attributeName="width" from="0" to="40.0" dur="1s" fill="freeze"/></rect>
+  <rect x="617.1" y="62" width="40.0" height="12" fill="#3178c6"><animate attributeName="width" from="0" to="40.0" dur="1s" fill="freeze"/></rect>
+  <rect x="657.1" y="62" width="40.0" height="12" fill="#701516"><animate attributeName="width" from="0" to="40.0" dur="1s" fill="freeze"/></rect>
+  <rect x="697.1" y="62" width="28.6" height="12" fill="#b07219"><animate attributeName="width" from="0" to="28.6" dur="1s" fill="freeze"/></rect>
+  <rect x="725.7" y="62" width="74.3" height="12" fill="#475569"><animate attributeName="width" from="0" to="74.3" dur="1s" fill="freeze"/></rect>
   </g>
   <circle cx="445" cy="100" r="5" fill="#f1e05a"/>
-  <text x="458" y="104" font-size="13" fill="#d5eef4">JavaScript<tspan fill="#7aa3b0" dx="6">25 %</tspan></text>
-  <circle cx="635" cy="100" r="5" fill="#3178c6"/>
-  <text x="648" y="104" font-size="13" fill="#d5eef4">TypeScript<tspan fill="#7aa3b0" dx="6">13 %</tspan></text>
-  <circle cx="445" cy="128" r="5" fill="#701516"/>
-  <text x="458" y="132" font-size="13" fill="#d5eef4">Ruby<tspan fill="#7aa3b0" dx="6">13 %</tspan></text>
-  <circle cx="635" cy="128" r="5" fill="#e34c26"/>
-  <text x="648" y="132" font-size="13" fill="#d5eef4">HTML<tspan fill="#7aa3b0" dx="6">13 %</tspan></text>
-  <circle cx="445" cy="156" r="5" fill="#8b5cf6"/>
-  <text x="458" y="160" font-size="13" fill="#d5eef4">CSS<tspan fill="#7aa3b0" dx="6">9 %</tspan></text>
+  <text x="458" y="104" font-size="13" fill="#d5eef4">JavaScript<tspan fill="#7aa3b0" dx="6">24 %</tspan></text>
+  <circle cx="635" cy="100" r="5" fill="#8b5cf6"/>
+  <text x="648" y="104" font-size="13" fill="#d5eef4">CSS<tspan fill="#7aa3b0" dx="6">14 %</tspan></text>
+  <circle cx="445" cy="128" r="5" fill="#e34c26"/>
+  <text x="458" y="132" font-size="13" fill="#d5eef4">HTML<tspan fill="#7aa3b0" dx="6">11 %</tspan></text>
+  <circle cx="635" cy="128" r="5" fill="#3178c6"/>
+  <text x="648" y="132" font-size="13" fill="#d5eef4">TypeScript<tspan fill="#7aa3b0" dx="6">11 %</tspan></text>
+  <circle cx="445" cy="156" r="5" fill="#701516"/>
+  <text x="458" y="160" font-size="13" fill="#d5eef4">Ruby<tspan fill="#7aa3b0" dx="6">11 %</tspan></text>
   <circle cx="635" cy="156" r="5" fill="#b07219"/>
-  <text x="648" y="160" font-size="13" fill="#d5eef4">Java<tspan fill="#7aa3b0" dx="6">9 %</tspan></text>
+  <text x="648" y="160" font-size="13" fill="#d5eef4">Java<tspan fill="#7aa3b0" dx="6">8 %</tspan></text>
   <circle cx="445" cy="184" r="5" fill="#475569"/>
-  <text x="458" y="188" font-size="13" fill="#d5eef4">Autres<tspan fill="#7aa3b0" dx="6">18 %</tspan></text>
+  <text x="458" y="188" font-size="13" fill="#d5eef4">Autres<tspan fill="#7aa3b0" dx="6">21 %</tspan></text>
   </g>
 </svg>
